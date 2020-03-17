@@ -2,14 +2,6 @@ This project provides a serial of APIs used for the interaction of three main co
 
 All of these APIs are used to transfer messages between the components by integrating an XMPP client to connect with each other through the XMPP server to control the optimization progress, automatically publish their own presence status and backup the optimization status for optimization recovery. They can be divided into three main groups based on their functionalities.
 
-| Tables   |          Are         |              Cool |
-|----------|:--------------------:|------------------:|
-| col 1 is | left-aligned c c c c | * $1600 * cdjc * csc aa |
-***
-
-| col 2 is |       centered       |               $12 |
-| col 3 is |     right-aligned    |                $1 |
-***
 
 | API                    | Description                                                                                                                                              | Components involved                                                                                                                                   | Type of communication | Data included                                                                                                                                                                                                                                                                                                                                                  |
 |------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
