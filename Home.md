@@ -1,1 +1,5 @@
 This project provides a serial of APIs used for the interaction of three main components([Simulation Orchestrator](https://github.com/cpswarm/SimulationOrchestrator), [Optimization Tool](https://github.com/cpswarm/frevo-next) and [Simulation Manager](https://github.com/cpswarm/StageSimulationManager)) based on parameter optimization in the distributed architecture of the Simulation and Optimization Environment in the [CPSWarm](https://github.com/cpswarm) project. 
+
+All of these APIs are used to transfer messages between the components by integrating an XMPP client to connect with each other through the XMPP server to control the optimization progress, automatically publish their own presence status and backup the optimization status for optimization recovery. They can be divided into three classifications into different packages based on their functionalities.
+
+1. **eu.cpswarm.optimization.messages**
