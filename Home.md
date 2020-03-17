@@ -3,4 +3,4 @@ This project provides a serial of APIs used for the interaction of three main co
 All of these APIs are used to transfer messages between the components by integrating an XMPP client to connect with each other through the XMPP server to control the optimization progress, automatically publish their own presence status and backup the optimization status for optimization recovery. They can be divided into three classifications into different packages based on their functionalities.
 
 1. **eu.cpswarm.optimization.messages**
-   ![parameter optimization API1](https://user-images.githubusercontent.com/28948513/76871542-77dd4280-686b-11ea-8a47-19e3f00fd90e.jpg)
+   ![parameter optimization API1](https://user-images.githubusercontent.com/28948513/76872291-88da8380-686c-11ea-89b6-fb86a41b2739.jpg)
