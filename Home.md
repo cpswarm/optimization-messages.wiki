@@ -5,7 +5,7 @@ All of these APIs are used to transfer messages between the components by integr
 | Tables   |          Are         |              Cool |
 |----------|:--------------------:|------------------:|
 | col 1 is | left-aligned c c c c | * $1600 * cdjc * csc aa |
-
+***
 
 | col 2 is |       centered       |               $12 |
 | col 3 is |     right-aligned    |                $1 |
