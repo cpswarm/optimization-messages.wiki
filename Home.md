@@ -4,3 +4,6 @@ All of these APIs are used to transfer messages between the components by integr
 
 1. **eu.cpswarm.optimization.messages**
    ![parameter optimization API1](https://user-images.githubusercontent.com/28948513/76872291-88da8380-686c-11ea-89b6-fb86a41b2739.jpg)
+1. **eu.cpswarm.optimization.statuses**
+   
+1. **eu.cpswarm.optimization.parameters**
